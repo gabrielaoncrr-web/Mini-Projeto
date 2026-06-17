@@ -1,0 +1,14 @@
+/home/gabriela/Documentos/MiniProjetoCertificados/bin/Debug/net10.0/MiniProjetoCertificados
+/home/gabriela/Documentos/MiniProjetoCertificados/bin/Debug/net10.0/MiniProjetoCertificados.deps.json
+/home/gabriela/Documentos/MiniProjetoCertificados/bin/Debug/net10.0/MiniProjetoCertificados.runtimeconfig.json
+/home/gabriela/Documentos/MiniProjetoCertificados/bin/Debug/net10.0/MiniProjetoCertificados.dll
+/home/gabriela/Documentos/MiniProjetoCertificados/bin/Debug/net10.0/MiniProjetoCertificados.pdb
+/home/gabriela/Documentos/MiniProjetoCertificados/obj/Debug/net10.0/MiniProjetoCertificados.GeneratedMSBuildEditorConfig.editorconfig
+/home/gabriela/Documentos/MiniProjetoCertificados/obj/Debug/net10.0/MiniProjetoCertificados.AssemblyInfoInputs.cache
+/home/gabriela/Documentos/MiniProjetoCertificados/obj/Debug/net10.0/MiniProjetoCertificados.AssemblyInfo.cs
+/home/gabriela/Documentos/MiniProjetoCertificados/obj/Debug/net10.0/MiniProjetoCertificados.csproj.CoreCompileInputs.cache
+/home/gabriela/Documentos/MiniProjetoCertificados/obj/Debug/net10.0/MiniProjetoCertificados.dll
+/home/gabriela/Documentos/MiniProjetoCertificados/obj/Debug/net10.0/refint/MiniProjetoCertificados.dll
+/home/gabriela/Documentos/MiniProjetoCertificados/obj/Debug/net10.0/MiniProjetoCertificados.pdb
+/home/gabriela/Documentos/MiniProjetoCertificados/obj/Debug/net10.0/MiniProjetoCertificados.genruntimeconfig.cache
+/home/gabriela/Documentos/MiniProjetoCertificados/obj/Debug/net10.0/ref/MiniProjetoCertificados.dll
